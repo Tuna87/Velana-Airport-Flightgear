@@ -1,0 +1,197 @@
+<groundnet>
+<version>1</version>
+<parkingList>
+<parkingList>
+<Parking index="0" type="gate" name="A1 (Main Apron) (C)" lat="N4 11.43861143" lon="E73 31.67248556" heading="-91" radius="20"/>
+<Parking index="1" type="gate" name="A2 (Main Apron) (C)" lat="N4 11.41676063" lon="E73 31.67254136" heading="-91" radius="20"/>
+<Parking index="2" type="gate" name="A3 (Main Apron) (C)" lat="N4 11.39451203" lon="E73 31.67077136" heading="-91" radius="20"/>
+<Parking index="3" type="gate" name="A4 (Main Apron) (C)" lat="N4 11.37240885" lon="E73 31.67124952" heading="-92" radius="20"/>
+<Parking index="4" type="gate" name="A5 (Main Apron) (C)" lat="N4 11.35029885" lon="E73 31.67157172" heading="-92" radius="20"/>
+<Parking index="5" type="gate" name="A6 (Main Apron) (C)" lat="N4 11.32155503" lon="E73 31.67177335" heading="-91" radius="20"/>
+<Parking index="6" type="gate" name="A7 (Main Apron) (C)" lat="N4 11.29932923" lon="E73 31.67245195" heading="-91" radius="20"/>
+<Parking index="7" type="gate" name="A8 (Main Apron) (C)" lat="N4 11.27706443" lon="E73 31.67284135" heading="-91" radius="20"/>
+<Parking index="8" type="gate" name="A9 (Main Apron) (C)" lat="N4 11.25545903" lon="E73 31.67323315" heading="-91" radius="20"/>
+<Parking index="9" type="gate" name="2 (Main Apron) (C)" lat="N4 11.20271880" lon="E73 31.67255976" heading="-90" radius="20"/>
+<Parking index="12" type="gate" name="3 (Main Apron) (C)" lat="N4 11.13280080" lon="E73 31.67373635" heading="-90" radius="20"/>
+<Parking index="16" type="gate" name="4R (Main Apron) (E)" lat="N4 11.07549780" lon="E73 31.66258535" heading="-90" radius="33"/>
+<Parking index="19" type="gate" name="5R (Main Apron) (E)" lat="N4 11.03185200" lon="E73 31.66331435" heading="-90" radius="33"/>
+<Parking index="22" type="gate" name="6R (Main Apron) (E)" lat="N4 10.98790080" lon="E73 31.66404034" heading="-90" radius="33"/>
+<Parking index="24" type="gate" name="7 (Main Apron) (E)" lat="N4 10.92775140" lon="E73 31.65300754" heading="-90" radius="33"/>
+<Parking index="27" type="gate" name="8 (Main Apron) (E)" lat="N4 10.88204940" lon="E73 31.65377854" heading="-90" radius="33"/>
+<Parking index="30" type="gate" name="9 (Main Apron) (E)" lat="N4 10.83634320" lon="E73 31.65452254" heading="-90" radius="33"/>
+<Parking index="33" type="gate" name="A-10 (Main Apron) (E)" lat="N4 10.78430760" lon="E73 31.65538533" heading="-90" radius="33"/>
+<Parking index="34" type="gate" name="A-11 (Main Apron) (E)" lat="N4 10.74519900" lon="E73 31.65604053" heading="-90" radius="33"/>
+<Parking index="35" type="gate" name="A-12 (Main Apron) (C)" lat="N4 10.71411120" lon="E73 31.67242713" heading="-90" radius="20"/>
+<Parking index="36" type="gate" name="F1R (East Apron) (C)" lat="N4 11.23686577" lon="E73 32.02460165" heading="89" radius="20"/>
+<Parking index="37" type="gate" name="F1L (East Apron) (C)" lat="N4 11.26042057" lon="E73 32.02455785" heading="89" radius="20"/>
+<Parking index="38" type="gate" name="F2 (East Apron) (E)" lat="N4 11.20137577" lon="E73 32.03313665" heading="89" radius="33"/>
+<Parking index="41" type="gate" name="F3 (East Apron) (E)" lat="N4 11.15384437" lon="E73 32.03320866" heading="89" radius="33"/>
+<Parking index="44" type="gate" name="F4 (East Apron) (E)" lat="N4 11.10649117" lon="E73 32.03332026" heading="89" radius="33"/>
+</parkingList>
+</parkingList>
+<TaxiNodes>
+<node index="109" lat="N4 12.75455280" lon="E73 31.86017220" isOnRunway="0" holdPointType="none"/>
+<node index="110" lat="N4 11.16432780" lon="E73 31.75452780" isOnRunway="0" holdPointType="none"/>
+<node index="111" lat="N4 11.21194080" lon="E73 31.75347420" isOnRunway="0" holdPointType="none"/>
+<node index="112" lat="N4 11.09015040" lon="E73 31.75552680" isOnRunway="0" holdPointType="none"/>
+<node index="113" lat="N4 10.91764260" lon="E73 31.75877580" isOnRunway="0" holdPointType="none"/>
+<node index="114" lat="N4 11.35767060" lon="E73 31.75111860" isOnRunway="0" holdPointType="none"/>
+<node index="115" lat="N4 11.42260800" lon="E73 31.75006260" isOnRunway="0" holdPointType="none"/>
+<node index="116" lat="N4 11.43987540" lon="E73 31.70870400" isOnRunway="0" holdPointType="none"/>
+<node index="117" lat="N4 10.87390980" lon="E73 31.75887300" isOnRunway="0" holdPointType="none"/>
+<node index="118" lat="N4 10.72214700" lon="E73 31.76172480" isOnRunway="0" holdPointType="none"/>
+<node index="119" lat="N4 10.71056580" lon="E73 31.74771420" isOnRunway="0" holdPointType="none"/>
+<node index="120" lat="N4 10.91212440" lon="E73 31.86169080" isOnRunway="0" holdPointType="none"/>
+<node index="121" lat="N4 10.91764740" lon="E73 31.80226140" isOnRunway="0" holdPointType="none"/>
+<node index="122" lat="N4 12.22055460" lon="E73 31.80155160" isOnRunway="0" holdPointType="none"/>
+<node index="123" lat="N4 12.22184700" lon="E73 31.86061920" isOnRunway="0" holdPointType="none"/>
+<node index="124" lat="N4 11.81298540" lon="E73 31.80116160" isOnRunway="0" holdPointType="none"/>
+<node index="125" lat="N4 11.81313420" lon="E73 31.86091440" isOnRunway="0" holdPointType="none"/>
+<node index="126" lat="N4 11.40490680" lon="E73 31.75034100" isOnRunway="0" holdPointType="none"/>
+<node index="128" lat="N4 11.40545760" lon="E73 31.86126000" isOnRunway="0" holdPointType="none"/>
+<node index="129" lat="N4 11.12906760" lon="E73 31.86151200" isOnRunway="0" holdPointType="none"/>
+<node index="130" lat="N4 11.12854080" lon="E73 31.80255240" isOnRunway="0" holdPointType="none"/>
+<node index="131" lat="N4 11.12821020" lon="E73 31.75505220" isOnRunway="0" holdPointType="none"/>
+<node index="134" lat="N4 11.08840560" lon="E73 31.95987120" isOnRunway="0" holdPointType="none"/>
+<node index="135" lat="N4 11.08822260" lon="E73 31.92022620" isOnRunway="0" holdPointType="none"/>
+<node index="136" lat="N4 11.08758060" lon="E73 31.86153660" isOnRunway="0" holdPointType="none"/>
+<node index="137" lat="N4 10.94416740" lon="E73 31.86163980" isOnRunway="0" holdPointType="none"/>
+<node index="138" lat="N4 10.91740380" lon="E73 31.84139640" isOnRunway="0" holdPointType="none"/>
+<node index="139" lat="N4 11.81473800" lon="E73 31.74357900" isOnRunway="0" holdPointType="none"/>
+<node index="140" lat="N4 11.89150680" lon="E73 31.68633720" isOnRunway="0" holdPointType="none"/>
+<node index="141" lat="N4 11.89303260" lon="E73 31.74221040" isOnRunway="0" holdPointType="none"/>
+<node index="142" lat="N4 12.21959280" lon="E73 31.73676060" isOnRunway="0" holdPointType="none"/>
+<node index="143" lat="N4 12.48091380" lon="E73 31.73289120" isOnRunway="0" holdPointType="none"/>
+<node index="144" lat="N4 12.52743900" lon="E73 31.74546780" isOnRunway="0" holdPointType="none"/>
+<node index="145" lat="N4 11.42124060" lon="E73 31.70906880" isOnRunway="0" holdPointType="none"/>
+<node index="146" lat="N4 11.35729920" lon="E73 31.70996640" isOnRunway="0" holdPointType="none"/>
+<node index="147" lat="N4 11.21091960" lon="E73 31.71255900" isOnRunway="0" holdPointType="none"/>
+<node index="148" lat="N4 11.16341760" lon="E73 31.71336900" isOnRunway="0" holdPointType="none"/>
+<node index="149" lat="N4 11.08887120" lon="E73 31.71460560" isOnRunway="0" holdPointType="none"/>
+<node index="150" lat="N4 10.71020280" lon="E73 31.72083420" isOnRunway="0" holdPointType="none"/>
+<node index="151" lat="N4 10.87242960" lon="E73 31.71811440" isOnRunway="0" holdPointType="none"/>
+<node index="153" lat="N4 11.81830380" lon="E73 31.68814860" isOnRunway="0" holdPointType="none"/>
+<node index="155" lat="N4 12.55755480" lon="E73 31.86034620" isOnRunway="0" holdPointType="none"/>
+<node index="156" lat="N4 12.55743180" lon="E73 31.80136800" isOnRunway="0" holdPointType="none"/>
+<node index="157" lat="N4 12.56260680" lon="E73 31.75497420" isOnRunway="0" holdPointType="none"/>
+<node index="158" lat="N4 12.74060040" lon="E73 31.80250440" isOnRunway="0" holdPointType="none"/>
+<node index="159" lat="N4 12.73300560" lon="E73 31.86019200" isOnRunway="0" holdPointType="none"/>
+<node index="160" lat="N4 12.75205740" lon="E73 31.83316800" isOnRunway="0" holdPointType="none"/>
+</TaxiNodes>
+<TaxiWaySegments>
+<arc begin="120" end="137" isPushBackRoute="0" name="18/36"/>
+<arc begin="137" end="120" isPushBackRoute="0" name="18/36"/>
+<arc begin="137" end="136" isPushBackRoute="0" name="18/36"/>
+<arc begin="136" end="137" isPushBackRoute="0" name="18/36"/>
+<arc begin="136" end="129" isPushBackRoute="0" name="18/36"/>
+<arc begin="129" end="136" isPushBackRoute="0" name="18/36"/>
+<arc begin="129" end="128" isPushBackRoute="0" name="18/36"/>
+<arc begin="128" end="129" isPushBackRoute="0" name="18/36"/>
+<arc begin="128" end="125" isPushBackRoute="0" name="18/36"/>
+<arc begin="125" end="128" isPushBackRoute="0" name="18/36"/>
+<arc begin="125" end="123" isPushBackRoute="0" name="18/36"/>
+<arc begin="123" end="125" isPushBackRoute="0" name="18/36"/>
+<arc begin="123" end="155" isPushBackRoute="0" name="18/36"/>
+<arc begin="155" end="123" isPushBackRoute="0" name="18/36"/>
+<arc begin="155" end="159" isPushBackRoute="0" name="18/36"/>
+<arc begin="159" end="155" isPushBackRoute="0" name="18/36"/>
+<arc begin="159" end="109" isPushBackRoute="0" name="18/36"/>
+<arc begin="109" end="159" isPushBackRoute="0" name="18/36"/>
+<arc begin="145" end="115" isPushBackRoute="0" name="B3"/>
+<arc begin="115" end="145" isPushBackRoute="0" name="B3"/>
+<arc begin="146" end="114" isPushBackRoute="0" name="B4"/>
+<arc begin="114" end="146" isPushBackRoute="0" name="B4"/>
+<arc begin="147" end="111" isPushBackRoute="0" name="B5"/>
+<arc begin="111" end="147" isPushBackRoute="0" name="B5"/>
+<arc begin="148" end="110" isPushBackRoute="0" name="B6"/>
+<arc begin="110" end="148" isPushBackRoute="0" name="B6"/>
+<arc begin="149" end="112" isPushBackRoute="0" name="B7"/>
+<arc begin="112" end="149" isPushBackRoute="0" name="B7"/>
+<arc begin="151" end="117" isPushBackRoute="0" name="B8"/>
+<arc begin="117" end="151" isPushBackRoute="0" name="B8"/>
+<arc begin="142" end="122" isPushBackRoute="0" name="D3"/>
+<arc begin="122" end="142" isPushBackRoute="0" name="D3"/>
+<arc begin="122" end="123" isPushBackRoute="0" name="D3"/>
+<arc begin="123" end="122" isPushBackRoute="0" name="D3"/>
+<arc begin="139" end="124" isPushBackRoute="0" name="D4"/>
+<arc begin="124" end="139" isPushBackRoute="0" name="D4"/>
+<arc begin="124" end="125" isPushBackRoute="0" name="D4"/>
+<arc begin="125" end="124" isPushBackRoute="0" name="D4"/>
+<arc begin="129" end="130" isPushBackRoute="0" name="D6"/>
+<arc begin="130" end="129" isPushBackRoute="0" name="D6"/>
+<arc begin="130" end="131" isPushBackRoute="0" name="D6"/>
+<arc begin="131" end="130" isPushBackRoute="0" name="D6"/>
+<arc begin="138" end="121" isPushBackRoute="0" name="D7"/>
+<arc begin="121" end="138" isPushBackRoute="0" name="D7"/>
+<arc begin="121" end="113" isPushBackRoute="0" name="D7"/>
+<arc begin="113" end="121" isPushBackRoute="0" name="D7"/>
+<arc begin="142" end="143" isPushBackRoute="0" name="C"/>
+<arc begin="143" end="142" isPushBackRoute="0" name="C"/>
+<arc begin="143" end="144" isPushBackRoute="0" name="C"/>
+<arc begin="144" end="143" isPushBackRoute="0" name="C"/>
+<arc begin="144" end="157" isPushBackRoute="0" name="C"/>
+<arc begin="157" end="144" isPushBackRoute="0" name="C"/>
+<arc begin="142" end="141" isPushBackRoute="0" name="C"/>
+<arc begin="141" end="142" isPushBackRoute="0" name="C"/>
+<arc begin="141" end="139" isPushBackRoute="0" name="C"/>
+<arc begin="139" end="141" isPushBackRoute="0" name="C"/>
+<arc begin="139" end="115" isPushBackRoute="0" name="C"/>
+<arc begin="115" end="139" isPushBackRoute="0" name="C"/>
+<arc begin="115" end="126" isPushBackRoute="0" name="C"/>
+<arc begin="126" end="115" isPushBackRoute="0" name="C"/>
+<arc begin="126" end="114" isPushBackRoute="0" name="C"/>
+<arc begin="114" end="126" isPushBackRoute="0" name="C"/>
+<arc begin="114" end="111" isPushBackRoute="0" name="C"/>
+<arc begin="111" end="114" isPushBackRoute="0" name="C"/>
+<arc begin="111" end="110" isPushBackRoute="0" name="C"/>
+<arc begin="110" end="111" isPushBackRoute="0" name="C"/>
+<arc begin="110" end="131" isPushBackRoute="0" name="C"/>
+<arc begin="131" end="110" isPushBackRoute="0" name="C"/>
+<arc begin="131" end="112" isPushBackRoute="0" name="C"/>
+<arc begin="112" end="131" isPushBackRoute="0" name="C"/>
+<arc begin="112" end="113" isPushBackRoute="0" name="C"/>
+<arc begin="113" end="112" isPushBackRoute="0" name="C"/>
+<arc begin="113" end="117" isPushBackRoute="0" name="C"/>
+<arc begin="117" end="113" isPushBackRoute="0" name="C"/>
+<arc begin="117" end="118" isPushBackRoute="0" name="C"/>
+<arc begin="118" end="117" isPushBackRoute="0" name="C"/>
+<arc begin="118" end="119" isPushBackRoute="0" name="B9"/>
+<arc begin="119" end="118" isPushBackRoute="0" name="B9"/>
+<arc begin="119" end="150" isPushBackRoute="0" name="B9"/>
+<arc begin="150" end="119" isPushBackRoute="0" name="B9"/>
+<arc begin="134" end="135" isPushBackRoute="0" name="E"/>
+<arc begin="135" end="134" isPushBackRoute="0" name="E"/>
+<arc begin="135" end="136" isPushBackRoute="0" name="E"/>
+<arc begin="136" end="135" isPushBackRoute="0" name="E"/>
+<arc begin="149" end="151" isPushBackRoute="0" name="A"/>
+<arc begin="151" end="149" isPushBackRoute="0" name="A"/>
+<arc begin="150" end="151" isPushBackRoute="0" name="A"/>
+<arc begin="151" end="150" isPushBackRoute="0" name="A"/>
+<arc begin="148" end="149" isPushBackRoute="0" name="A"/>
+<arc begin="149" end="148" isPushBackRoute="0" name="A"/>
+<arc begin="147" end="148" isPushBackRoute="0" name="A"/>
+<arc begin="148" end="147" isPushBackRoute="0" name="A"/>
+<arc begin="146" end="147" isPushBackRoute="0" name="A"/>
+<arc begin="147" end="146" isPushBackRoute="0" name="A"/>
+<arc begin="146" end="145" isPushBackRoute="0" name="A"/>
+<arc begin="145" end="146" isPushBackRoute="0" name="A"/>
+<arc begin="116" end="145" isPushBackRoute="0" name="A"/>
+<arc begin="145" end="116" isPushBackRoute="0" name="A"/>
+<arc begin="153" end="139" isPushBackRoute="0" name="F"/>
+<arc begin="139" end="153" isPushBackRoute="0" name="F"/>
+<arc begin="141" end="140" isPushBackRoute="0" name="G"/>
+<arc begin="140" end="141" isPushBackRoute="0" name="G"/>
+<arc begin="137" end="138" isPushBackRoute="0" name="D7"/>
+<arc begin="138" end="137" isPushBackRoute="0" name="D7"/>
+<arc begin="157" end="156" isPushBackRoute="0" name="D2"/>
+<arc begin="156" end="157" isPushBackRoute="0" name="D2"/>
+<arc begin="156" end="155" isPushBackRoute="0" name="D2"/>
+<arc begin="155" end="156" isPushBackRoute="0" name="D2"/>
+<arc begin="158" end="157" isPushBackRoute="0" name="D1"/>
+<arc begin="157" end="158" isPushBackRoute="0" name="D1"/>
+<arc begin="159" end="160" isPushBackRoute="0" name="D1"/>
+<arc begin="160" end="159" isPushBackRoute="0" name="D1"/>
+<arc begin="160" end="158" isPushBackRoute="0" name="D1"/>
+<arc begin="158" end="160" isPushBackRoute="0" name="D1"/>
+</TaxiWaySegments>
+</groundnet>
